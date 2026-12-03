@@ -3,116 +3,17 @@
   <id>https://alerts.ncdr.nat.gov.tw/RSS.aspx</id>
   <title>NCDR_CAP-</title>
   <link rel="self" href="https://cbs.tw/download/rssatomfeed.xml"/>
-  <updated>2026-11-25T16:48:15+08:00</updated>
+  <updated>2026-12-03T09:26:26+08:00</updated>
   <author>
     <name>NCDR</name>
   </author>
   <entry>
-    <id>cwa.gov.tw_earthquakeEW_115008601</id>
-    <title>地震速報</title>
-    <sent>2026-11-25T16:47:57+08:00</sent>
-    <expires>2026-11-25T16:50:56+08:00</expires>
-    <sender>
-      <value>中央氣象署</value>
-    </sender>
-    <status>Actual</status>
-    <msgType>Alert</msgType>
-    <eventCode>
-      <value>earthquakeEW</value>
-    </eventCode>
-    <area>
-      <areaDesc>地震速報廣播範圍</areaDesc>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001402</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001408</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001503</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001510</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001513</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001401</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001403</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001404</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001405</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001406</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001407</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001412</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001413</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001409</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001410</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001414</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001415</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001411</value>
-      </geocode>
-      <geocode>
-        <valueName>Taiwan_Geocode_103</valueName>
-        <value>1001416</value>
-      </geocode>
-    </area>
-    <channel>
-      <value>4370</value>
-    </channel>
-    <link rel="alternate" href="https://cbs.tw/26113cdd5db5"/>
-    <text>[地震速報 Earthquake Alert]11/25 16:47左右臺東地區發生顯著有感地震，慎防強烈搖晃，就近避難「趴下、掩護、穩住」，氣象署。Felt earthquake alert. Keep calm and seek cover nearby. CWA</text>
-    <description type="html"><![CDATA[[地震速報 Earthquake Alert]11/25 16:47左右臺東地區發生顯著有感地震，慎防強烈搖晃，就近避難「趴下、掩護、穩住」，氣象署。Felt earthquake alert. Keep calm and seek cover nearby. CWA]]></description>
-  </entry>
-  <entry>
-    <id>A2026112421464050446599010</id>
+    <id>A2026120308421855046717460</id>
     <title>水庫放流</title>
-    <sent>2026-11-24T21:51:04+08:00</sent>
-    <expires>2026-11-24T23:50:24+08:00</expires>
+    <sent>2026-12-03T09:26:03+08:00</sent>
+    <expires>2026-12-03T09:55:00+08:00</expires>
     <sender>
-      <value>台灣電力股份有限公司東部發電廠</value>
+      <value>台灣電力股份有限公司大觀發電廠</value>
     </sender>
     <status>Actual</status>
     <msgType>Alert</msgType>
@@ -121,61 +22,13 @@
     </eventCode>
     <area>
       <areaDesc>發布區域1</areaDesc>
-      <polygon>24.18091388197871,121.57184731422225 24.181540277349487,121.57399308143424 24.181540277349487,121.57875668464479 24.179387030380152,121.5937770551286 24.17527618527555,121.60403382240182 24.169285859668253,121.61476265846166 24.165762007420295,121.61793839393536 24.16129832163604,121.62978302894547 24.156129648459817,121.63780819831824 24.155346497916018,121.64600502906798 24.155503128408856,121.65360104499834 24.15315365085343,121.66604649482777 24.14923775891954,121.66720520912224 24.147044807020677,121.66866433082636 24.1405440499522,121.66737687049918 24.130831459704222,121.66222702919046 24.120804786410883,121.65394436775226 24.12358570033125,121.65038239418038 24.127933205204613,121.64639126716612 24.12965649957882,121.64278637825 24.12922567816184,121.64021145759565 24.132907196213832,121.6315854734035 24.13729354744783,121.627551431045 24.13940834160255,121.62497651039062 24.14191471900704,121.62467610298096 24.146183279908044,121.62373196540769 24.14947271581964,121.6216720288842 24.15311449252814,121.61574971137917 24.155463970803655,121.61287438331512 24.155816388818415,121.60592209754833 24.15867485457012,121.59995686469905 24.16333440818804,121.59639489112719 24.166075242669326,121.58901345191802 24.168150406786022,121.58218991218395 24.16470483278206,121.57219063697617 24.17179165098465,121.56643998084812 24.18091388197871,121.57184731422225</polygon>
+      <polygon>23.920264446183378,121.0604238217733 23.920107528602582,121.0604238217733 23.920107528602582,121.06025216039635 23.88181394349247,121.07741829809163 23.88212787143101,121.02694985326748 23.91963677471643,121.02454659399015 23.920264446183378,121.0604238217733</polygon>
     </area>
     <channel>
       <value>911</value>
     </channel>
-    <link rel="alternate" href="https://cbs.tw/26113cdd5d4d"/>
-    <text>[水壩放水警戒] 台電溪畔壩因上游雨量持續增加,預訂於11月24日22時40分起,視水位進行必要之調節，請立霧溪下游沿岸附近民眾加強注意並遠離河床，以策安全。[Reservoir discharge] 16:00 LIWU River level rise. Plz stay away.1911 TAIPOWER(台電公司1911).Taipower03-8350161</text>
-    <description type="html"><![CDATA[[水壩放水警戒] 台電溪畔壩因上游雨量持續增加,預訂於11月24日22時40分起,視水位進行必要之調節，請立霧溪下游沿岸附近民眾加強注意並遠離河床，以策安全。[Reservoir discharge] 16:00 LIWU River level rise. Plz stay away.1911 TAIPOWER(台電公司1911).Taipower03-8350161]]></description>
-  </entry>
-  <entry>
-    <id>A2026112309423972446566410</id>
-    <title>水庫放流</title>
-    <sent>2026-11-23T09:43:02+08:00</sent>
-    <expires>2026-11-23T09:52:24+08:00</expires>
-    <sender>
-      <value>台灣電力股份有限公司桂山發電廠</value>
-    </sender>
-    <status>Actual</status>
-    <msgType>Alert</msgType>
-    <eventCode>
-      <value>ReservoirDis</value>
-    </eventCode>
-    <area>
-      <areaDesc>發布區域1</areaDesc>
-      <circle>24.862584448389015,121.56605240759069 3.173242304169935</circle>
-    </area>
-    <channel>
-      <value>911</value>
-    </channel>
-    <link rel="alternate" href="https://cbs.tw/26113cdd5d39"/>
-    <text>[水庫放水警戒] 阿玉壩水庫將於09時45分增加排放水，請桶後溪及南勢溪下游沿岸附近民眾加強注意並立刻遠離河床，以策安全。[Reservoir discharge] Tonghou River and Nanshi River level rise at 09:45. Plz stay away right now. 1911, TAIPOWER.台電公司1911關心您</text>
-    <description type="html"><![CDATA[[水庫放水警戒] 阿玉壩水庫將於09時45分增加排放水，請桶後溪及南勢溪下游沿岸附近民眾加強注意並立刻遠離河床，以策安全。[Reservoir discharge] Tonghou River and Nanshi River level rise at 09:45. Plz stay away right now. 1911, TAIPOWER.台電公司1911關心您]]></description>
-  </entry>
-  <entry>
-    <id>A2026111818305296946513760</id>
-    <title>水庫放流</title>
-    <sent>2026-11-19T09:40:03+08:00</sent>
-    <expires>2026-11-19T09:50:00+08:00</expires>
-    <sender>
-      <value>台灣電力股份有限公司明潭發電廠</value>
-    </sender>
-    <status>Actual</status>
-    <msgType>Alert</msgType>
-    <eventCode>
-      <value>ReservoirDis</value>
-    </eventCode>
-    <area>
-      <areaDesc>發布區域1</areaDesc>
-      <polygon>23.8298843453327,120.87123870849611 23.78732302910402,120.87192535400392 23.785123910667497,120.8485794067383 23.80946921866304,120.76154708862306 23.8317686566498,120.77356338500978 23.825644544796113,120.8434295654297 23.832396754339406,120.86111068725587 23.8298843453327,120.87123870849611</polygon>
-    </area>
-    <channel>
-      <value>911</value>
-    </channel>
-    <link rel="alternate" href="https://cbs.tw/26113cdd5d35"/>
-    <text>明潭電廠銃櫃壩放水通知，預定今日11/19 10：00起放水，逐遞增加放水量最大至每秒40立方公尺以下，請在銃櫃溪及水里溪附近的民眾遠離水域以免發生危險。Taipower049-2776605</text>
-    <description type="html"><![CDATA[明潭電廠銃櫃壩放水通知，預定今日11/19 10：00起放水，逐遞增加放水量最大至每秒40立方公尺以下，請在銃櫃溪及水里溪附近的民眾遠離水域以免發生危險。Taipower049-2776605]]></description>
+    <link rel="alternate" href="https://cbs.tw/26123cdd5db9"/>
+    <text>[水庫放水警戒]栗栖壩自2026年12月3日09時40分進行放水，請栗栖溪下游沿岸附近民眾加強注意並遠離河床，以策安全。（大觀電廠關心您）2026/12/3  09:40 Zhuoshui River level rises. Plz stay away.。(Takuan plant care about you).Taipower049-2774016</text>
+    <description type="html"><![CDATA[[水庫放水警戒]栗栖壩自2026年12月3日09時40分進行放水，請栗栖溪下游沿岸附近民眾加強注意並遠離河床，以策安全。（大觀電廠關心您）2026/12/3  09:40 Zhuoshui River level rises. Plz stay away.。(Takuan plant care about you).Taipower049-2774016]]></description>
   </entry>
 </feed>
