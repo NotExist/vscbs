@@ -1,0 +1,23 @@
+{
+  "month": "202612",
+  "generatedAt": "2026-12-31T21:57:09Z",
+  "archived": 12,
+  "accumulated": 11,
+  "matched": 11,
+  "coverage": 0.9167,
+  "missedByEvent": {
+    "evacuation": 1
+  },
+  "missed": [
+    {
+      "id": "A2026123123345297147143210",
+      "title": "疏散避難",
+      "sent": "2026-12-31T23:36:03+08:00",
+      "expires": "2026-12-31T23:40:11+08:00",
+      "lifetimeHours": 0.07,
+      "msgType": "Alert",
+      "event": "evacuation"
+    }
+  ],
+  "extra": []
+}

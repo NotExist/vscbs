@@ -3,10 +3,34 @@
   <id>https://alerts.ncdr.nat.gov.tw/RSS.aspx</id>
   <title>NCDR_CAP-</title>
   <link rel="self" href="https://cbs.tw/download/rssatomfeed.xml"/>
-  <updated>2026-12-30T09:25:25+08:00</updated>
+  <updated>2026-12-31T23:36:20+08:00</updated>
   <author>
     <name>NCDR</name>
   </author>
+  <entry>
+    <id>A2026123123345297147143210</id>
+    <title>疏散避難</title>
+    <sent>2026-12-31T23:36:03+08:00</sent>
+    <expires>2026-12-31T23:40:11+08:00</expires>
+    <sender>
+      <value>臺中市政府新聞局</value>
+    </sender>
+    <status>Actual</status>
+    <msgType>Alert</msgType>
+    <eventCode>
+      <value>evacuation</value>
+    </eventCode>
+    <area>
+      <areaDesc>發布區域1</areaDesc>
+      <polygon>24.185214155492247,120.6518819182875 24.176046502672875,120.65179609029309 24.176124861470413,120.65514338207385 24.17980767068659,120.65561543604294 24.182706828705797,120.65681702796421 24.184587328415162,120.65664537197547 24.18450897481399,120.65454258611321 24.18517497889014,120.65299768221439 24.185214155492247,120.6518819182875</polygon>
+    </area>
+    <channel>
+      <value>4371</value>
+    </channel>
+    <link rel="alternate" href="https://cbs.tw/26123cdd5e35"/>
+    <text>2027跨年晚會中央球場內人數已滿，為避免發生踩踏風險，已實施總量管制，請前往凱旋路及中科路轉播現場觀賞演出，謝謝您的配合。臺中市政府關心您04-22289111</text>
+    <description type="html"><![CDATA[2027跨年晚會中央球場內人數已滿，為避免發生踩踏風險，已實施總量管制，請前往凱旋路及中科路轉播現場觀賞演出，謝謝您的配合。臺中市政府關心您04-22289111]]></description>
+  </entry>
   <entry>
     <id>A2026123009240742247110660</id>
     <title>疏散避難</title>

@@ -1,9 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:cap="urn:oasis:names:tc:emergency:cap:1.1" xmlns:georss="http://www.georss.org/georss">
   <id>202612</id>
-  <title>CBS-ATOM(即時 feed 累積)</title>
-  <updated>2026-12-30T09:56:59+08:00</updated>
-  <description type="html"><![CDATA[2026年12月 即時 feed 累積,官方月彙整發布前的暫存]]></description>
+  <title>CBS-ATOM</title>
+  <link ref="alternate" href="https://cbs.tw/files/list.xml"/>
+  <updated>2027-01-01T00:00:01+08:00</updated>
+  <author>
+    <name>NCDR</name>
+  </author>
+  <description type="html"><![CDATA[2026年12月 月彙整]]></description>
+  <entry>
+    <id>A2026123123345297147143210</id>
+    <title>疏散避難</title>
+    <sent>2026-12-31T23:36:03+08:00</sent>
+    <expires>2026-12-31T23:40:11+08:00</expires>
+    <sender>
+      <value>臺中市政府新聞局</value>
+    </sender>
+    <status>Actual</status>
+    <msgType>Alert</msgType>
+    <eventCode>
+      <value>evacuation</value>
+    </eventCode>
+    <area>
+      <areaDesc>發布區域1</areaDesc>
+      <polygon>24.185214155492247,120.6518819182875 24.176046502672875,120.65179609029309 24.176124861470413,120.65514338207385 24.17980767068659,120.65561543604294 24.182706828705797,120.65681702796421 24.184587328415162,120.65664537197547 24.18450897481399,120.65454258611321 24.18517497889014,120.65299768221439 24.185214155492247,120.6518819182875</polygon>
+    </area>
+    <link ref="alternate">https://cbs.tw/26123cdd5e35</link>
+    <channel>
+      <value>4371</value>
+    </channel>
+    <text>2027跨年晚會中央球場內人數已滿，為避免發生踩踏風險，已實施總量管制，請前往凱旋路及中科路轉播現場觀賞演出，謝謝您的配合。臺中市政府關心您04-22289111</text>
+    <description type="html"><![CDATA[2027跨年晚會中央球場內人數已滿，為避免發生踩踏風險，已實施總量管制，請前往凱旋路及中科路轉播現場觀賞演出，謝謝您的配合。臺中市政府關心您04-22289111]]></description>
+  </entry>
   <entry>
     <id>A2026123009240742247110660</id>
     <title>疏散避難</title>
@@ -21,10 +49,10 @@
       <areaDesc>發布區域1</areaDesc>
       <polygon>23.724973143142883,121.38104309275214 23.71350671895035,121.38258832062847 23.699525742248305,121.49830871936908 23.703453134187136,121.51049885039367 23.719004445407364,121.51307423018758 23.727643261561074,121.50242932703935 23.763763015547827,121.50637824272336 23.767688472040412,121.50260101902563 23.76878757863584,121.48697704827578 23.753242208247116,121.47959429286654 23.736124451369644,121.4751303012237 23.72968507991864,121.44130697993008 23.730784507324497,121.41950209767482 23.727172068167263,121.39495014363933 23.724973143142883,121.38104309275214</polygon>
     </area>
+    <link ref="alternate">https://cbs.tw/26123cdd5e31</link>
     <channel>
       <value>4371</value>
     </channel>
-    <link rel="alternate" href="https://cbs.tw/26123cdd5e31"/>
     <text>[疏散避難]萬里溪堰塞湖目前穩定溢流仍存在有不確定性風險，請勿進入萬里溪堤防周邊及河床等縣府公告警戒區，違者將依災害防救法舉發裁罰。 
  [Evacuation and Shelter]The Wanli Stream landslide-dammed lake is currently experiencing stable overflow; however, residual uncertainties and potential risks remain. Members of the public are advised not to enter the county government-designated alert zones, including areas surrounding the Wanli Stream embankment and riverbed. Violators will be reported and subject to penalties in accordance with the Disaster Prevention and Protection Act.
 https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-8462119</text>
@@ -49,10 +77,10 @@ https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-846
       <areaDesc>發布區域1</areaDesc>
       <polygon>23.724973143142883,121.38104309275214 23.71350671895035,121.38258832062847 23.699525742248305,121.49830871936908 23.703453134187136,121.51049885039367 23.719004445407364,121.51307423018758 23.727643261561074,121.50242932703935 23.763763015547827,121.50637824272336 23.767688472040412,121.50260101902563 23.76878757863584,121.48697704827578 23.753242208247116,121.47959429286654 23.736124451369644,121.4751303012237 23.72968507991864,121.44130697993008 23.730784507324497,121.41950209767482 23.727172068167263,121.39495014363933 23.724973143142883,121.38104309275214</polygon>
     </area>
+    <link ref="alternate">https://cbs.tw/26123cdd5e2d</link>
     <channel>
       <value>4371</value>
     </channel>
-    <link rel="alternate" href="https://cbs.tw/26123cdd5e2d"/>
     <text>[疏散避難]萬里溪堰塞湖目前穩定溢流仍存在有不確定性風險，請勿進入萬里溪堤防周邊及河床等縣府公告警戒區，違者將依災害防救法舉發裁罰。 
  [Evacuation and Shelter]The Wanli Stream landslide-dammed lake is currently experiencing stable overflow; however, residual uncertainties and potential risks remain. Members of the public are advised not to enter the county government-designated alert zones, including areas surrounding the Wanli Stream embankment and riverbed. Violators will be reported and subject to penalties in accordance with the Disaster Prevention and Protection Act.
 https://www.hl.gov.tw/kra/.Hualien County EOC03-8462119</text>
@@ -77,10 +105,10 @@ https://www.hl.gov.tw/kra/.Hualien County EOC03-8462119]]></description>
       <areaDesc>發布區域1</areaDesc>
       <polygon>23.724973143142883,121.38104309275214 23.71350671895035,121.38258832062847 23.699525742248305,121.49830871936908 23.703453134187136,121.51049885039367 23.719004445407364,121.51307423018758 23.727643261561074,121.50242932703935 23.763763015547827,121.50637824272336 23.767688472040412,121.50260101902563 23.76878757863584,121.48697704827578 23.753242208247116,121.47959429286654 23.736124451369644,121.4751303012237 23.72968507991864,121.44130697993008 23.730784507324497,121.41950209767482 23.727172068167263,121.39495014363933 23.724973143142883,121.38104309275214</polygon>
     </area>
+    <link ref="alternate">https://cbs.tw/26123cdd5e29</link>
     <channel>
       <value>4371</value>
     </channel>
-    <link rel="alternate" href="https://cbs.tw/26123cdd5e29"/>
     <text>[疏散避難]萬里溪堰塞湖目前穩定溢流仍存在有不確定性風險，請勿進入萬里溪堤防周邊及河床等縣府公告警戒區，違者將依災害防救法舉發裁罰。 
  [Evacuation and Shelter]The Wanli Stream landslide-dammed lake is currently experiencing stable overflow; however, residual uncertainties and potential risks remain. Members of the public are advised not to enter the county government-designated alert zones, including areas surrounding the Wanli Stream embankment and riverbed. Violators will be reported and subject to penalties in accordance with the Disaster Prevention and Protection Act.
 https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-8462119</text>
@@ -90,7 +118,7 @@ https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-846
   </entry>
   <entry>
     <id>A2026122015294497646977460</id>
-    <title>水庫放流</title>
+    <title>農田水利署(水庫放水)</title>
     <sent>2026-12-20T15:41:03+08:00</sent>
     <expires>2026-12-20T16:50:41+08:00</expires>
     <sender>
@@ -105,16 +133,16 @@ https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-846
       <areaDesc>發布區域1</areaDesc>
       <polygon>24.6000880037756,120.818570971944 24.6048039637908,120.833712157409 24.6019545772716,120.840652042387 24.6022582510775,120.843838932548 24.6030460361155,120.844715346348 24.6079047067999,120.865220615946 24.6033157618532,120.877888774391 24.58690438684,120.887465320939 24.5535574096927,120.882460620798 24.5544762360035,120.880511357514 24.5527052596372,120.877271275778 24.5526966017545,120.873077160674 24.5529243425857,120.869231450086 24.5511301843747,120.863103458069 24.5518948359639,120.859897007134 24.551272024424,120.852919035697 24.5480694962862,120.849992670238 24.5472755005977,120.844997652339 24.5474942714935,120.840988106577 24.5503210845238,120.836089804263 24.5761104489971,120.84667032746 24.5860097947894,120.845806873487 24.6000880037756,120.818570971944</polygon>
     </area>
+    <link ref="alternate">https://cbs.tw/26123cdd5e25</link>
     <channel>
       <value>911</value>
     </channel>
-    <link rel="alternate" href="https://cbs.tw/26123cdd5e25"/>
     <text>[水庫放水警戒]明德水庫自 12月20日17時00分進行放水，請老田寮溪下游沿岸附近民眾加強注意並儘速遠離河道，以策安全。[Reservoir discharge]Mingde Reservoir will discharge at 17:00 on 12/20. Please keep away from Laotianliao creek.農業部農水署苗栗管理處037-250770</text>
     <description type="html"><![CDATA[[水庫放水警戒]明德水庫自 12月20日17時00分進行放水，請老田寮溪下游沿岸附近民眾加強注意並儘速遠離河道，以策安全。[Reservoir discharge]Mingde Reservoir will discharge at 17:00 on 12/20. Please keep away from Laotianliao creek.農業部農水署苗栗管理處037-250770]]></description>
   </entry>
   <entry>
     <id>A2026122013213168746976310</id>
-    <title>水庫放流</title>
+    <title>台電東部電廠(水庫放水)</title>
     <sent>2026-12-20T14:00:04+08:00</sent>
     <expires>2026-12-20T16:00:00+08:00</expires>
     <sender>
@@ -129,16 +157,16 @@ https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-846
       <areaDesc>發布區域1</areaDesc>
       <polygon>24.18091388197871,121.57184731422225 24.181540277349487,121.57399308143424 24.181540277349487,121.57875668464479 24.179387030380152,121.5937770551286 24.17527618527555,121.60403382240182 24.169285859668253,121.61476265846166 24.165762007420295,121.61793839393536 24.16129832163604,121.62978302894547 24.156129648459817,121.63780819831824 24.155346497916018,121.64600502906798 24.155503128408856,121.65360104499834 24.15315365085343,121.66604649482777 24.14923775891954,121.66720520912224 24.147044807020677,121.66866433082636 24.1405440499522,121.66737687049918 24.130831459704222,121.66222702919046 24.120804786410883,121.65394436775226 24.12358570033125,121.65038239418038 24.127933205204613,121.64639126716612 24.12965649957882,121.64278637825 24.12922567816184,121.64021145759565 24.132907196213832,121.6315854734035 24.13729354744783,121.627551431045 24.13940834160255,121.62497651039062 24.14191471900704,121.62467610298096 24.146183279908044,121.62373196540769 24.14947271581964,121.6216720288842 24.15311449252814,121.61574971137917 24.155463970803655,121.61287438331512 24.155816388818415,121.60592209754833 24.15867485457012,121.59995686469905 24.16333440818804,121.59639489112719 24.166075242669326,121.58901345191802 24.168150406786022,121.58218991218395 24.16470483278206,121.57219063697617 24.17179165098465,121.56643998084812 24.18091388197871,121.57184731422225</polygon>
     </area>
+    <link ref="alternate">https://cbs.tw/26123cdd5e21</link>
     <channel>
       <value>911</value>
     </channel>
-    <link rel="alternate" href="https://cbs.tw/26123cdd5e21"/>
     <text>[水壩放水警戒] 台電溪畔壩因上游雨量持續增加,預訂於12月20日15時00分起,視水位進行必要之調節，請立霧溪下游沿岸附近民眾加強注意並遠離河床，以策安全。[Reservoir discharge] 15:00 LIWU River level rise. Plz stay away.1911 TAIPOWER(台電公司1911).Taipower03-8350161</text>
     <description type="html"><![CDATA[[水壩放水警戒] 台電溪畔壩因上游雨量持續增加,預訂於12月20日15時00分起,視水位進行必要之調節，請立霧溪下游沿岸附近民眾加強注意並遠離河床，以策安全。[Reservoir discharge] 15:00 LIWU River level rise. Plz stay away.1911 TAIPOWER(台電公司1911).Taipower03-8350161]]></description>
   </entry>
   <entry>
     <id>ardswc.gov.tw_debrisFlowLandSlide_20261220113300_49</id>
-    <title>土石流</title>
+    <title>土石流及大規模崩塌</title>
     <sent>2026-12-20T11:41:03+08:00</sent>
     <expires>2026-12-20T17:33:00+08:00</expires>
     <sender>
@@ -153,10 +181,10 @@ https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-846
       <areaDesc>高雄市那瑪夏區</areaDesc>
       <circle>23.228518,120.69391 1.0</circle>
     </area>
+    <link ref="alternate">https://cbs.tw/26123cdd5e1d</link>
     <channel>
       <value>911</value>
     </channel>
-    <link rel="alternate" href="https://cbs.tw/26123cdd5e1d"/>
     <text>[土石流及大規模崩塌][二次災害高風險區提醒]高雄市那瑪夏區瑪雅里高市DF069(民族橋)之1小時累積雨量22mm已達注意值，請提高警覺，詳網址 https://gov.tw/syq 農業部農村水保署0800_246246
 [Warning]Rainfall has reached the cautionary threshold.</text>
     <description type="html"><![CDATA[[土石流及大規模崩塌][二次災害高風險區提醒]高雄市那瑪夏區瑪雅里高市DF069(民族橋)之1小時累積雨量22mm已達注意值，請提高警覺，詳網址 https://gov.tw/syq 農業部農村水保署0800_246246
@@ -164,7 +192,7 @@ https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-846
   </entry>
   <entry>
     <id>A2026122008385046546973310</id>
-    <title>水庫放流</title>
+    <title>農田水利署(水庫放水)</title>
     <sent>2026-12-20T08:46:03+08:00</sent>
     <expires>2026-12-20T08:55:27+08:00</expires>
     <sender>
@@ -179,16 +207,16 @@ https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-846
       <areaDesc>發布區域1</areaDesc>
       <polygon>24.6309880436986,120.893342857429 24.630319465303,120.896054188108 24.6273186809595,120.898671696985 24.628137484201,120.902561712275 24.628227625589,120.906803119814 24.6301247168885,120.910532994049 24.6283195541005,120.914329288584 24.6218488376165,120.915832490895 24.6219648680321,120.914811958012 24.6217312048838,120.914014887221 24.6222263357779,120.913249205593 24.622897033381,120.913631416277 24.6235672905446,120.913248280206 24.6235952697316,120.911239213779 24.6230692918169,120.90913487802 24.6233307201573,120.907603989815 24.6244076648104,120.904956341544 24.6251937306682,120.903361245299 24.6248135448443,120.901480031131 24.6234397474043,120.895996098503 24.6235555985907,120.894911755702 24.6230300936598,120.893796063124 24.6232335869438,120.89299865287 24.6228242357763,120.891276972161 24.6239322104249,120.891594910961 24.6269637010352,120.891273391635 24.6309880436986,120.893342857429</polygon>
     </area>
+    <link ref="alternate">https://cbs.tw/26123cdd5e19</link>
     <channel>
       <value>911</value>
     </channel>
-    <link rel="alternate" href="https://cbs.tw/26123cdd5e19"/>
     <text>[水庫放水警戒]劍潭水庫自12月20日09時30分進行放水，請南港溪下游沿岸附近民眾加強注意並儘速遠離河道，以策安全。Jiantan Reservoir will discharge at 09:30 on12/20 Please keep away from Nangang creek.農業部農水署苗栗管理處037-665735</text>
     <description type="html"><![CDATA[[水庫放水警戒]劍潭水庫自12月20日09時30分進行放水，請南港溪下游沿岸附近民眾加強注意並儘速遠離河道，以策安全。Jiantan Reservoir will discharge at 09:30 on12/20 Please keep away from Nangang creek.農業部農水署苗栗管理處037-665735]]></description>
   </entry>
   <entry>
     <id>A2026121921435911946970710</id>
-    <title>水庫放流</title>
+    <title>農田水利署(水庫放水)</title>
     <sent>2026-12-19T22:00:03+08:00</sent>
     <expires>2026-12-19T22:10:00+08:00</expires>
     <sender>
@@ -203,16 +231,16 @@ https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-846
       <areaDesc>發布區域1</areaDesc>
       <polygon>24.674621749472,120.966430727285 24.6735231175643,120.969055236863 24.6731651438573,120.971897454562 24.6739503624735,120.974365294851 24.6738388718588,120.977767736872 24.6744386432107,120.982238830669 24.6733191788505,120.984079571633 24.673295220852,120.985238968738 24.6741861073618,120.985449665119 24.6746438380533,120.988453524842 24.6734161530152,120.992669618162 24.6723326924075,120.993170325612 24.6723086525988,120.994013515664 24.6712974302466,120.994856745262 24.6706473267624,120.994487881814 24.671610346843,120.992696074457 24.6705508557748,120.991115178975 24.6694433249122,120.991668587578 24.6687767851816,120.991079061866 24.6633912807729,120.992187560525 24.6610109088295,120.991516174858 24.6622682111417,120.986343122596 24.6616899522791,120.985899019367 24.6606542854555,120.982684779402 24.6609190140589,120.981630851758 24.6640731897256,120.981867520998 24.6658326873189,120.97875982702 24.6660768277616,120.975219788691 24.6651555404929,120.974121012314 24.6638060985714,120.968351110686 24.6677858128374,120.963806213138 24.6710817095945,120.963562072726 24.674621749472,120.966430727285</polygon>
     </area>
+    <link ref="alternate">https://cbs.tw/26123cdd5e15</link>
     <channel>
       <value>911</value>
     </channel>
-    <link rel="alternate" href="https://cbs.tw/26123cdd5e15"/>
     <text>[水庫放水警戒]大埔水庫自12月 19日23時00分進行調節性放水，請峨眉溪下游沿岸附近民眾加強注意並儘速遠離河道，以策安全。[Reservoir discharge] Dapu Reservoir will discharge at (時間)23:00 on 12月19日. Please keep away from Emei creek.農業部農水署苗栗管理處037-602145</text>
     <description type="html"><![CDATA[[水庫放水警戒]大埔水庫自12月 19日23時00分進行調節性放水，請峨眉溪下游沿岸附近民眾加強注意並儘速遠離河道，以策安全。[Reservoir discharge] Dapu Reservoir will discharge at (時間)23:00 on 12月19日. Please keep away from Emei creek.農業部農水署苗栗管理處037-602145]]></description>
   </entry>
   <entry>
     <id>ardswc.gov.tw_debrisFlowLandSlide_20261219171300_34</id>
-    <title>土石流</title>
+    <title>土石流及大規模崩塌</title>
     <sent>2026-12-19T17:20:04+08:00</sent>
     <expires>2026-12-19T23:13:00+08:00</expires>
     <sender>
@@ -227,10 +255,10 @@ https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-846
       <areaDesc>宜蘭縣頭城鎮</areaDesc>
       <circle>24.978784,121.945586 2.0</circle>
     </area>
+    <link ref="alternate">https://cbs.tw/26123cdd5e11</link>
     <channel>
       <value>911</value>
     </channel>
-    <link rel="alternate" href="https://cbs.tw/26123cdd5e11"/>
     <text>[土石流及大規模崩塌][二次災害高風險區提醒]宜蘭縣頭城鎮石城里石城火車站之1小時累積雨量21.5mm已達注意值，請提高警覺，詳網址 https://gov.tw/3ck 農業部農村水保署0800_246246
 [Warning]Rainfall has reached the cautionary threshold.</text>
     <description type="html"><![CDATA[[土石流及大規模崩塌][二次災害高風險區提醒]宜蘭縣頭城鎮石城里石城火車站之1小時累積雨量21.5mm已達注意值，請提高警覺，詳網址 https://gov.tw/3ck 農業部農村水保署0800_246246
@@ -238,7 +266,7 @@ https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-846
   </entry>
   <entry>
     <id>A2026121115492077846854460</id>
-    <title>水庫放流</title>
+    <title>台電東部電廠(水庫放水)</title>
     <sent>2026-12-11T16:00:05+08:00</sent>
     <expires>2026-12-11T18:00:00+08:00</expires>
     <sender>
@@ -253,16 +281,16 @@ https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-846
       <areaDesc>發布區域1</areaDesc>
       <polygon>24.18091388197871,121.57184731422225 24.181540277349487,121.57399308143424 24.181540277349487,121.57875668464479 24.179387030380152,121.5937770551286 24.17527618527555,121.60403382240182 24.169285859668253,121.61476265846166 24.165762007420295,121.61793839393536 24.16129832163604,121.62978302894547 24.156129648459817,121.63780819831824 24.155346497916018,121.64600502906798 24.155503128408856,121.65360104499834 24.15315365085343,121.66604649482777 24.14923775891954,121.66720520912224 24.147044807020677,121.66866433082636 24.1405440499522,121.66737687049918 24.130831459704222,121.66222702919046 24.120804786410883,121.65394436775226 24.12358570033125,121.65038239418038 24.127933205204613,121.64639126716612 24.12965649957882,121.64278637825 24.12922567816184,121.64021145759565 24.132907196213832,121.6315854734035 24.13729354744783,121.627551431045 24.13940834160255,121.62497651039062 24.14191471900704,121.62467610298096 24.146183279908044,121.62373196540769 24.14947271581964,121.6216720288842 24.15311449252814,121.61574971137917 24.155463970803655,121.61287438331512 24.155816388818415,121.60592209754833 24.15867485457012,121.59995686469905 24.16333440818804,121.59639489112719 24.166075242669326,121.58901345191802 24.168150406786022,121.58218991218395 24.16470483278206,121.57219063697617 24.17179165098465,121.56643998084812 24.18091388197871,121.57184731422225</polygon>
     </area>
+    <link ref="alternate">https://cbs.tw/26123cdd5e0d</link>
     <channel>
       <value>911</value>
     </channel>
-    <link rel="alternate" href="https://cbs.tw/26123cdd5e0d"/>
     <text>[水壩放水警戒] 台電溪畔壩因上游雨量持續增加,預訂於12月11日17時00分起,視水位進行必要之調節，請立霧溪下游沿岸附近民眾加強注意並遠離河床，以策安全。[Reservoir discharge] 17:00 LIWU River level rise. Plz stay away.1911 TAIPOWER(台電公司1911).Taipower03-8350161</text>
     <description type="html"><![CDATA[[水壩放水警戒] 台電溪畔壩因上游雨量持續增加,預訂於12月11日17時00分起,視水位進行必要之調節，請立霧溪下游沿岸附近民眾加強注意並遠離河床，以策安全。[Reservoir discharge] 17:00 LIWU River level rise. Plz stay away.1911 TAIPOWER(台電公司1911).Taipower03-8350161]]></description>
   </entry>
   <entry>
     <id>A2026120308421855046717460</id>
-    <title>水庫放流</title>
+    <title>台電大觀電廠(水庫放水)</title>
     <sent>2026-12-03T09:26:03+08:00</sent>
     <expires>2026-12-03T09:55:00+08:00</expires>
     <sender>
@@ -277,10 +305,10 @@ https://www.hl.gov.tw/kra/.花蓮縣災害應變中心(Hualien County EOC)03-846
       <areaDesc>發布區域1</areaDesc>
       <polygon>23.920264446183378,121.0604238217733 23.920107528602582,121.0604238217733 23.920107528602582,121.06025216039635 23.88181394349247,121.07741829809163 23.88212787143101,121.02694985326748 23.91963677471643,121.02454659399015 23.920264446183378,121.0604238217733</polygon>
     </area>
+    <link ref="alternate">https://cbs.tw/26123cdd5db9</link>
     <channel>
       <value>911</value>
     </channel>
-    <link rel="alternate" href="https://cbs.tw/26123cdd5db9"/>
     <text>[水庫放水警戒]栗栖壩自2026年12月3日09時40分進行放水，請栗栖溪下游沿岸附近民眾加強注意並遠離河床，以策安全。（大觀電廠關心您）2026/12/3  09:40 Zhuoshui River level rises. Plz stay away.。(Takuan plant care about you).Taipower049-2774016</text>
     <description type="html"><![CDATA[[水庫放水警戒]栗栖壩自2026年12月3日09時40分進行放水，請栗栖溪下游沿岸附近民眾加強注意並遠離河床，以策安全。（大觀電廠關心您）2026/12/3  09:40 Zhuoshui River level rises. Plz stay away.。(Takuan plant care about you).Taipower049-2774016]]></description>
   </entry>
