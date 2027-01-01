@@ -1,6 +1,12 @@
 {
-  "mirroredAt": "2026-12-31T21:57:09Z",
+  "mirroredAt": "2027-01-01T02:51:52Z",
   "months": [
+    {
+      "id": "202701",
+      "bytes": 3025,
+      "entries": 1,
+      "partial": true
+    },
     {
       "id": "202612",
       "bytes": 26225,
